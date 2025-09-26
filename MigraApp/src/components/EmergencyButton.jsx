@@ -6,25 +6,14 @@ const EmergencyButton = ({ language }) => {
   const emergencyContacts = [
     { 
       name: {
-        es: 'Policía',
-        pt: 'Polícia',
-        en: 'Police',
-        fr: 'Police',
-        zh: '警察'
+        es: 'Emergencias',
+        pt: 'Emergências',
+        en: 'Emergencies',
+        fr: 'Urgences',
+        zh: '紧急情况'
       }, 
       number: '911', 
       icon: 'local_police' 
-    },
-    { 
-      name: {
-        es: 'Emergencias Médicas',
-        pt: 'Emergências Médicas',
-        en: 'Medical Emergencies',
-        fr: 'Urgences Médicales',
-        zh: '医疗紧急情况'
-      }, 
-      number: '105', 
-      icon: 'ambulance' 
     },
     { 
       name: {

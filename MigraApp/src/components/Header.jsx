@@ -53,20 +53,6 @@ const Header = ({ currentPage, setCurrentPage, language, setLanguage }) => {
         </button>
         
         <button 
-          className={currentPage === 'services' ? 'nav-btn active' : 'nav-btn'}
-          onClick={() => setCurrentPage('services')}
-          aria-label="Servicios"
-        >
-          <span className="material-icons">local_hospital</span>
-          <span className="nav-text">
-            {language === 'es' ? 'Servicios' : 
-             language === 'pt' ? 'Serviços' : 
-             language === 'en' ? 'Services' :
-             language === 'fr' ? 'Services' : '服务'}
-          </span>
-        </button>
-        
-        <button 
           className={currentPage === 'procedures' ? 'nav-btn active' : 'nav-btn'}
           onClick={() => setCurrentPage('procedures')}
           aria-label="Trámites"
@@ -79,7 +65,35 @@ const Header = ({ currentPage, setCurrentPage, language, setLanguage }) => {
              language === 'fr' ? 'Démarches' : '手续'}
           </span>
         </button>
+
+        <button 
+          className={currentPage === 'services' ? 'nav-btn active' : 'nav-btn'}
+          onClick={() => setCurrentPage('services')}
+          aria-label="Servicios"
+        >
+          <span className="material-icons">local_hospital</span>
+          <span className="nav-text">
+            {language === 'es' ? 'Servicios' : 
+             language === 'pt' ? 'Serviços' : 
+             language === 'en' ? 'Services' :
+             language === 'fr' ? 'Services' : '服务'}
+          </span>
+        </button>
+        <button 
+          className={currentPage === 'Migra Movil' ? 'nav-btn active' : 'nav-btn'}
+          onClick={() => setCurrentPage('migra-movil')}>
+          
         
+          <span className="material-icons">airport_shuttle</span>
+          <span className="nav-text">
+            {language === 'es' ? 'Migra Movil' : 
+             language === 'pt' ? 'Migra Móvel' : 
+             language === 'en' ? 'Migra Mobile' :
+             language === 'fr' ? 'Migra Movil' : '米格拉移动'}
+          </span>
+        </button>
+        
+              
         <button 
           className={currentPage === 'community' ? 'nav-btn active' : 'nav-btn'}
           onClick={() => setCurrentPage('community')}

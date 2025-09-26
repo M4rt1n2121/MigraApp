@@ -41,14 +41,14 @@ const Home = ({ language }) => {
       <div className="quick-guide">
         <h3>
           {language === 'es' 
-            ? 'Tus primeros 7 días en Uruguay'
+            ? 'Tus primeros días en Uruguay'
             : language === 'pt' 
-              ? 'Seus primeiros 7 dias no Uruguai'
+              ? 'Seus primeiros dias no Uruguai'
               : language === 'en'
-                ? 'Your first 7 days in Uruguay'
+                ? 'Your first days in Uruguay'
                 : language === 'fr'
-                  ? 'Vos premiers 7 jours en Uruguay'
-                  : '在乌拉圭的前7天'
+                  ? 'Vos premiers jours en Uruguay'
+                  : '乌拉圭的第一天'
           }
         </h3>
         <div className="guide-steps">

@@ -1,111 +1,113 @@
 export const homeItems = [
   {
-    icon: 'map',
+    icon: 'document_scanner',
     title: {
-      es: 'Mapa de Servicios',
-      pt: 'Mapa de Serviços',
-      en: 'Services Map',
-      fr: 'Carte des Services',
-      zh: '服务地图'
+      es: 'Normativa Migratoria',
+      pt: 'Regulamentos de Imigração',
+      en: 'Immigration Regulations',
+      fr: 'Règlements sur l immigration',
+      zh: '移民法规'
     },
     description: {
-      es: 'Encuentra hospitales, refugios, comedores y oficinas públicas cerca de tu ubicación',
-      pt: 'Encontre hospitais, abrigos, refeitórios e escritórios públicos perto de sua localização',
-      en: 'Find hospitals, shelters, dining rooms and public offices near your location',
-      fr: 'Trouvez des hôpitaux, des refuges, des cantines et des bureaux publics près de votre emplacement',
-      zh: '在您的位置附近找到医院、庇护所、食堂和公共办公室'
+      es: 'Encuentra toda la normativa migratoria vigente en Uruguay',
+      pt: 'Encontre todas as regulamentações de imigração atuais no Uruguai.',
+      en: 'Find all the current immigration regulations in Uruguay',
+      fr: 'Retrouvez toutes les réglementations d immigration en vigueur en Uruguay.',
+      zh: '查找乌拉圭现行的所有移民法规。'
     },
-    action: () => console.log('Acceder al mapa')
+    action: () => console.log('Acceder a normativa')
   },
+
   {
-    icon: 'directions_bus',
+    icon: 'phone',
     title: {
-      es: 'Migra Móvil',
-      pt: 'Migra Móvel',
-      en: 'Migra Mobile',
-      fr: 'Migra Mobile',
-      zh: '移民移动服务'
+      es: 'Telefonos',
+      pt: 'Telefones',
+      en: 'Telephones',
+      fr: 'Téléphones',
+      zh: '电话'
     },
     description: {
-      es: 'Consulta la ubicación en tiempo real del Migra Móvil y agenda tu turno',
-      pt: 'Consulte a localização em tempo real do Migra Móvel e agende seu turno',
-      en: 'Check the real-time location of the Migra Mobile and schedule your appointment',
-      fr: 'Consultez la localisation en temps réel du Migra Mobile et planifiez votre rendez-vous',
-      zh: '查看移民移动服务的实时位置并预约您的时间'
-    },
-    action: () => console.log('Ver Migra Móvil')
-  },
-  {
-    icon: 'school',
-    title: {
-      es: 'Educación',
-      pt: 'Educação',
-      en: 'Education',
-      fr: 'Éducation',
-      zh: '教育'
-    },
-    description: {
-      es: 'Información sobre inscripciones escolares, programas de educación y apoyo',
-      pt: 'Informações sobre matrículas escolares, programas de educação e apoio',
-      en: 'Information about school enrollment, education programs and support',
-      fr: 'Informations sur les inscriptions scolaires, les programmes éducatifs et le soutien',
+      es: 'Aquí encontrarás los números de teléfonos de la Dirección Nacional de Migración.',
+      pt: 'Aqui você encontrará os números de telefone da Direção Nacional de Imigração.',
+      en: 'Here you will find the telephone numbers for the National Immigration Directorate.',
+      fr: 'Vous trouverez ici les numéros de téléphone de la Direction nationale des migrations. ',
       zh: '关于学校注册、教育计划和支持的信息'
     },
-    action: () => console.log('Acceder a educación')
+    action: () => console.log('Acceder a telefonos')
   },
   {
-    icon: 'local_hospital',
+    icon: 'info',
     title: {
-      es: 'Salud',
-      pt: 'Saúde',
-      en: 'Health',
-      fr: 'Santé',
-      zh: '健康'
+      es: 'Acerca de la Dirección Nacional de Migración',
+      pt: 'Sobre a Direção Nacional de Migração',
+      en: 'About the National Directorate of Migration',
+      fr: 'À propos de la Direction nationale des migrations',
+      zh: '关于国家移民局'
     },
     description: {
-      es: 'Acceso a servicios de salud, emergencias y programas de vacunación',
-      pt: 'Acesso a serviços de saúde, emergências e programas de vacinação',
-      en: 'Access to health services, emergencies and vaccination programs',
-      fr: 'Accès aux services de santé, aux urgences et aux programmes de vaccination',
-      zh: '获取医疗服务、紧急情况和疫苗接种计划'
+      es: 'Aquí encontrarás información sobre la Dirección Nacional de Migración y sus servicios.',
+      pt: 'Aqui você encontrará informações sobre a Direção Nacional de Migração e seus serviços.',
+      en: 'Here you will find information about the National Directorate of Migration and its services.',
+      fr: 'Vous trouverez ici des informations sur la Direction nationale des migrations et ses services.',
+      zh: '在这里您将找到有关国家移民局及其服务的信息。'
     },
-    action: () => console.log('Acceder a salud')
+    action: () => console.log('Acceder a Acerca de')
   },
   {
-    icon: 'family_restroom',
+    icon: 'account_balance',
     title: {
-      es: 'Apoyo Familiar',
-      pt: 'Apoio Familiar',
-      en: 'Family Support',
-      fr: 'Soutien Familial',
-      zh: '家庭支持'
+      es: 'Oficinas e Inspectorias de la Dirección Nacional de Migración',
+      pt: 'Oficinas e Inspetorias da Direção Nacional de Migração',
+      en: 'Offices and Inspectorates of the National Directorate of Migration',
+      fr: 'Bureaux et inspections de la Direction nationale des migrations',
+      zh: '国家移民局的办公室和检查机构'
     },
     description: {
-      es: 'Programas de apoyo para familias, niños y cuidado infantil',
-      pt: 'Programas de apoio para famílias, crianças e cuidados infantis',
-      en: 'Support programs for families, children and child care',
-      fr: 'Programmes de soutien pour les familles, les enfants et la garde d\'enfants',
-      zh: '为家庭、儿童和育儿提供支持计划'
+      es: 'Aquí encontrarás la direccíon y telefonos de las distintas oficinas e inspectorias de la Dirección Nacional de Migración.',
+      pt: 'Aqui você encontrará o endereço e os telefones dos vários escritórios e inspetorias da Direção Nacional de Migração.',
+      en: 'Here you will find the address and phone numbers of the various offices and inspectorates of the National Directorate of Migration.',
+      fr: 'Vous trouverez ici l\'adresse et les numéros de téléphone des différents bureaux et inspections de la Direction nationale des migrations.',
+      zh: '在这里您将找到国家移民局各个办公室和检查机构的地址和电话号码。'
     },
-    action: () => console.log('Acceder a apoyo familiar')
+    action: () => console.log('Acceder a Oficinas')
+  },
+  
+  {
+    icon: 'share',
+    title: {
+      es: 'Redes Sociales',
+      pt: 'Redes Sociais',
+      en: 'Social Networks',
+      fr: 'Réseaux Sociaux',
+      zh: '社交网络'
+    },
+    description: {
+      es: 'Aquí encontrarás las redes sociales oficiales de la Dirección Nacional de Migración.',
+      pt: 'Aqui você encontrará as redes sociais oficiais da Direção Nacional de Migração.',
+      en: 'Here you will find the official social networks of the National Directorate of Migration.',
+      fr: 'Vous trouverez ici les réseaux sociaux officiels de la Direction nationale des migrations.',
+      zh: '在这里您将找到国家移民局的官方社交网络。'
+    },
+    action: () => console.log('Acceder a redes sociales')
   },
   {
-    icon: 'work',
+    icon: 'question_answer',
     title: {
-      es: 'Empleo',
-      pt: 'Emprego',
-      en: 'Employment',
-      fr: 'Emploi',
-      zh: '就业'
+      es: 'Preguntas Frecuentes',
+      pt: 'Perguntas Frequentes',
+      en: 'Frequently Asked Questions',
+      fr: 'Questions Fréquentes',
+      zh: '常见问题'
     },
     description: {
-      es: 'Oportunidades laborales, capacitación y asesoramiento para migrantes',
-      pt: 'Oportunidades de trabalho, capacitação e aconselhamento para migrantes',
-      en: 'Job opportunities, training and counseling for migrants',
-      fr: 'Opportunités d\'emploi, formation et conseils pour les migrants',
-      zh: '为移民提供工作机会、培训和咨询'
+      es: 'Resuelve tus dudas con las preguntas más frecuentes sobre migración en Uruguay',
+      pt: 'Esclareça suas dúvidas com as perguntas mais frequentes sobre imigração no Uruguai',
+      en: 'Clear your doubts with the most frequently asked questions about migration in Uruguay',
+      fr: 'Éclaircissez vos doutes avec les questions les plus fréquemment posées sur la migration en Uruguay',
+      zh: '通过有关乌拉圭移民的常见问题解答来消除您的疑虑'
     },
-    action: () => console.log('Acceder a empleo')
+    action: () => console.log('Acceder a preguntas frecuentes')
   }
 ];
 
@@ -125,24 +127,26 @@ export const servicesItems = [
       en: 'Health centers and public hospitals available 24 hours',
       fr: 'Centres de santé et hôpitaux publics disponibles 24 heures sur 24',
       zh: '24小时可用的医疗中心和公立医院'
-    }
+    },  
+    action: () => console.log('Acceder a hospitales')
   },
   {
-    icon: 'restaurant',
+    icon: 'family_restroom',
     title: {
-      es: 'Comedores',
-      pt: 'Refeitórios',
-      en: 'Dining Rooms',
-      fr: 'Cantines',
-      zh: '食堂'
+      es: 'Apoyo Familiar',
+      pt: 'Apoio Familiar',
+      en: 'Family Support',
+      fr: 'Soutien Familial',
+      zh: '家庭支持'
     },
     description: {
-      es: 'Lugares donde puedes acceder a alimentación gratuita o a bajo costo',
-      pt: 'Locais onde você pode acessar alimentación gratuita ou de baixo custo',
-      en: 'Places where you can access free or low-cost food',
-      fr: 'Lieux où vous pouvez accéder à une alimentation gratuite ou à faible coût',
-      zh: '您可以获得免费或低成本食物的地方'
-    }
+      es: 'Servicios de apoyo para familias migrantes',
+      pt: 'Serviços de apoio para famílias migrantes',
+      en: 'Support services for migrant families',
+      fr: 'Services de soutien aux familles migrantes',
+      zh: '为移民家庭提供支持服务'
+    },
+    action: () => console.log('Acceder a apoyo familiar')
   },
   {
     icon: 'night_shelter',
@@ -159,30 +163,32 @@ export const servicesItems = [
       en: 'Temporary accommodation for people in vulnerable situations',
       fr: 'Hébergement temporaire pour les personnes en situation de vulnérabilité',
       zh: '为处于脆弱状况的人们提供临时住宿'
-    }
+    }, 
+    action: () => console.log('Acceder a refugios')
   },
   {
     icon: 'local_police',
     title: {
-      es: 'Comisarías',
-      pt: 'Delegacias',
+      es: 'Seccionales de Policiales',
+      pt: 'Delegacias de Polícia',
       en: 'Police Stations',
-      fr: 'Commissariats',
+      fr: 'Commissariats de Police',
       zh: '警察局'
     },
     description: {
-      es: 'Comisarías de policía y centros de atención al migrante',
-      pt: 'Delegacias de polícia e centros de atendimento ao migrante',
-      en: 'Police stations and migrant assistance centers',
-      fr: 'Commissariats de police et centres d\'assistance aux migrants',
-      zh: '警察局和移民援助中心'
-    }
+      es: 'Ubicacion y telefonos de Secionales Policiales.',
+      pt: 'Localização e telefones das Delegacias de Polícia.',
+      en: 'Location and phone numbers of Police Stations.',
+      fr: 'Emplacement et numéros de téléphone des commissariats de police.',
+      zh: '警察局的位置和电话号码。'
+    },
+    action: () => console.log('Acceder a seccionales de policía')
   },
   {
     icon: 'account_balance',
     title: {
-      es: 'Oficinas Públicas',
-      pt: 'Escritórios Públicos',
+      es: 'Organismos Públicos',
+      pt: 'Órgãos Públicos',
       en: 'Public Offices',
       fr: 'Bureaux Publics',
       zh: '公共办公室'
@@ -193,7 +199,44 @@ export const servicesItems = [
       en: 'Ministries and government offices for procedures',
       fr: 'Ministères et bureaux gouvernementaux pour les démarches',
       zh: '办理手续的部门和政府办公室'
-    }
+    },
+    action: () => console.log('Acceder a organismos públicos')
+  },
+  {
+    icon: 'school',
+    title: {
+      es: 'Escuelas',
+      pt: 'Escolas',
+      en: 'Schools',
+      fr: 'Écoles',
+      zh: '学校'
+    },
+    description: {
+      es: 'Información sobre inscripción, planes educativos y apoyo',
+      pt: 'Informações sobre inscrição, planos educacionais e apoio',
+      en: 'Information on enrollment, educational plans and support',
+      fr: 'Informations sur l\'inscription, les plans éducatifs et le soutien',
+      zh: '关于学校注册、教育计划和支持的信息'
+    },
+    action: () => console.log('Acceder a escuelas')
+  },
+  {
+    icon: 'work',
+    title: {
+      es: 'Empleo',
+      pt: 'Emprego',
+      en: 'Employment',
+      fr: 'Emploi',
+      zh: '就业'
+    },
+    description: {
+      es: 'Recursos para la búsqueda de empleo y capacitación laboral',
+      pt: 'Recursos para busca de emprego e capacitação profissional',
+      en: 'Resources for job search and job training',
+      fr: 'Ressources pour la recherche d\'emploi et la formation professionnelle',
+      zh: '求职和职业培训资源'
+    },
+    action: () => console.log('Acceder a empleo')
   },
   {
     icon: 'local_library',
@@ -215,6 +258,95 @@ export const servicesItems = [
 ];
 
 export const proceduresItems = [
+  { icon: 'people', 
+    title: {
+      es: 'Permiso de Menor',
+      pt: 'Permissão para Menores',
+      en: 'Minor Permit',
+      fr: 'Permis pour Mineurs',
+      zh: '未成年人许可证'
+    },
+    description: {
+      es: 'Trámite para obtener el permiso de salida del país para menores de edad',
+      pt: 'Procedimento para obter a permissão de saída do país para menores de idade',
+      en: 'Procedure to obtain the exit permit for minors',
+      fr: 'Démarche pour obtenir le permis de sortie du pays pour les mineurs',
+      zh: '获得未成年人出境许可的手续'
+    },
+    action: () => console.log('Acceder a permiso de menor')
+  },
+  {
+    icon: 'home',
+    title: {
+      es: 'Solicitud de Refugio',
+      pt: 'Pedido de Refúgio',
+      en: 'Refugee Application',
+      fr: 'Demande d\'Asile',
+      zh: '难民申请'
+    },
+    description: {
+      es: 'Procedimiento para solicitar el estatus de refugiado en Uruguay',
+      pt: 'Procedimento para solicitar o status de refugiado no Uruguai',
+      en: 'Procedure to apply for refugee status in Uruguay',
+      fr: 'Procédure pour demander le statut de réfugié en Uruguay',
+      zh: '在乌拉圭申请难民身份的程序'
+    },
+    action: () => console.log('Acceder a solicitud de refugio')
+  },
+  {
+    icon: 'badge',
+    title: {
+      es: 'Residencia',
+      pt: 'Residência',
+      en: 'Residency',
+      fr: 'Résidence',
+      zh: '居留权'
+    },
+    description: {
+      es: 'Solicitud de residencia permanente, temporal o por arraigo en Uruguay',
+      pt: 'Solicitação de residência permanente, temporária ou por arraigo no Uruguai',
+      en: 'Application for permanent, temporary, or residency by establishment in Uruguay',
+      fr: 'Demande de résidence permanente, temporaire ou par établissement en Uruguay',
+      zh: '在乌拉圭申请永久、临时或定居居留权'
+    },
+    action: () => console.log('Acceder a residencias')
+  },
+  {
+    icon: 'card_membership',
+    title: {
+      es: 'Visas',
+      pt: 'Vistos',
+      en: 'Visas',
+      fr: 'Visas',
+      zh: '签证'
+    },
+    description: {
+      es: 'Información sobre tipos de visas y requisitos para solicitarlas',
+      pt: 'Informações sobre tipos de vistos e requisitos para solicitá-los',
+      en: 'Information on types of visas and requirements to apply for them',
+      fr: 'Informations sur les types de visas et les conditions pour les demander',
+      zh: '有关签证类型和申请要求的信息'
+    },
+    action: () => console.log('Acceder a visas')
+  },
+  {
+    icon: 'history',
+    title: {
+      es: 'Certificado de Movimiento Migratorios',
+      pt: 'Certificado de Movimentos Migratórios',
+      en: 'Certificate of Migratory Movements',
+      fr: 'Certificat de Mouvements Migratoires',
+      zh: '移民动态证书'
+    },
+    description: {
+      es: 'Trámite para obtener el certificado de movimientos migratorios',
+      pt: 'Procedimento para obter o certificado de movimentos migratórios',
+      en: 'Procedure to obtain the certificate of migratory movements',
+      fr: 'Démarche pour obtenir le certificat de mouvements migratoires',
+      zh: '获取移民动态证书的手续'
+    },
+    action: () => console.log('Acceder a certificado de movimientos migratorios')
+  },
   {
     icon: 'assignment_ind',
     title: {
@@ -230,93 +362,30 @@ export const proceduresItems = [
       en: 'Procedure to obtain your Uruguayan identity card',
       fr: 'Démarche pour obtenir votre carte d\'identité uruguayenne',
       zh: '获取乌拉圭身份证的手续'
-    }
+    },
+    action: () => console.log('Acceder a cédula de identidad')
   },
+  
   {
-    icon: 'badge',
+    icon: 'airport_shuttle', 
     title: {
-      es: 'Residencia',
-      pt: 'Residência',
-      en: 'Residency',
-      fr: 'Résidence',
-      zh: '居留权'
+      es: 'Migra Móvil',
+      pt: 'Migra Móvel',
+      en: 'Migra Mobile',
+      fr: 'Migra Mobile',
+      zh: '移民移动服务'
     },
     description: {
-      es: 'Solicitud de residencia permanente o temporal en Uruguay',
-      pt: 'Solicitação de residência permanente ou temporária no Uruguai',
-      en: 'Application for permanent or temporary residency in Uruguay',
-      fr: 'Demande de résidence permanente ou temporaire en Uruguay',
-      zh: '申请乌拉圭的永久或临时居留权'
-    }
-  },
-  {
-    icon: 'local_police',
-    title: {
-      es: 'Registro Migratorio',
-      pt: 'Registro Migratório',
-      en: 'Migration Registry',
-      fr: 'Registre Migratoire',
-      zh: '移民登记'
+      es: 'Consulta la ubicación donde se encontrara el Migra Móvil y agenda tu turno',
+      pt: 'Consulte a localização onde o Migra Móvel estará e agende sua consulta',
+      en: 'Check the location where the Migra Mobile will be and schedule your appointment',
+      fr: 'Consultez l\'emplacement où se trouvera le Migra Mobile et prenez rendez-vous',
+      zh: '查看Migra Mobile的位置并安排您的预约'
     },
-    description: {
-      es: 'Registro de entrada y documentación migratoria requerida',
-      pt: 'Registro de entrada e documentação migratória necessária',
-      en: 'Entry registration and required migration documentation',
-      fr: 'Enregistrement d\'entrée et documentation migratoire requise',
-      zh: '入境登记和所需的移民文件'
-    }
+    action: (navigate) => navigate('/migra-movil')
   },
-  {
-    icon: 'healing',
-    title: {
-      es: 'Carné de Salud',
-      pt: 'Carteira de Saúde',
-      en: 'Health Card',
-      fr: 'Carnet de Santé',
-      zh: '健康卡'
-    },
-    description: {
-      es: 'Obtención del carné de salud para trabajo y estudios',
-      pt: 'Obtenção da carteira de saúde para trabalho e estudos',
-      en: 'Obtaining health card for work and studies',
-      fr: 'Obtention du carnet de santé pour le travail et les études',
-      zh: '为工作和学习获取健康卡'
-    }
-  },
-  {
-    icon: 'school',
-    title: {
-      es: 'Inscripción Educativa',
-      pt: 'Inscrição Educacional',
-      en: 'Educational Enrollment',
-      fr: 'Inscription Scolaire',
-      zh: '教育注册'
-    },
-    description: {
-      es: 'Inscripción de niños y adultos en instituciones educativas',
-      pt: 'Inscrição de crianças e adultos em instituições educacionais',
-      en: 'Enrollment of children and adults in educational institutions',
-      fr: 'Inscription d\'enfants et d\'adultes dans des établissements d\'enseignement',
-      zh: '儿童和成人在教育机构的注册'
-    }
-  },
-  {
-    icon: 'attach_money',
-    title: {
-      es: 'Ayudas Sociales',
-      pt: 'Ajudas Sociais',
-      en: 'Social Assistance',
-      fr: 'Aides Sociales',
-      zh: '社会援助'
-    },
-    description: {
-      es: 'Programas de apoyo económico y social para migrantes',
-      pt: 'Programas de apoio econômico e social para migrantes',
-      en: 'Economic and social support programs for migrants',
-      fr: 'Programmes de soutien économique et social pour les migrants',
-      zh: '为移民提供的经济和社会支持计划'
-    }
-  }
+  
+  
 ];
 
 export const communityItems = [
@@ -335,7 +404,8 @@ export const communityItems = [
       en: 'Connect with communities from your country of origin in Uruguay',
       fr: 'Connectez-vous avec des communautés de votre pays d\'origine en Uruguay',
       zh: '在乌拉圭与您原籍国的社区联系'
-    }
+    },
+    action: () => console.log('Acceder a comunidades')
   },
   {
     icon: 'volunteer_activism',
@@ -352,7 +422,8 @@ export const communityItems = [
       en: 'Opportunities to participate as a volunteer and help others',
       fr: 'Opportunités de participer en tant que bénévole et d\'aider les autres',
       zh: '作为志愿者参与并帮助他人的机会'
-    }
+    },
+    action: () => console.log('Acceder a voluntariado')
   },
   {
     icon: 'celebration',
@@ -369,24 +440,8 @@ export const communityItems = [
       en: 'Cultural activities and events for the migrant community',
       fr: 'Activités et événements culturels pour la communauté migrante',
       zh: '为移民社区举办的文化活动和事件'
-    }
-  },
-  {
-    icon: 'forum',
-    title: {
-      es: 'Foros de Ayuda',
-      pt: 'Fóruns de Ajuda',
-      en: 'Help Forums',
-      fr: 'Forums d\'Aide',
-      zh: '帮助论坛'
     },
-    description: {
-      es: 'Espacios de conversación y apoyo entre migrantes',
-      pt: 'Espaços de conversação e apoio entre migrantes',
-      en: 'Conversation and support spaces among migrants',
-      fr: 'Espaces de conversation et de soutien entre migrants',
-      zh: '移民之间的对话和支持空间'
-    }
+    action: () => console.log('Acceder a eventos culturales')
   },
   {
     icon: 'connect_without_contact',
@@ -405,23 +460,7 @@ export const communityItems = [
       zh: '为移民提供法律和社会支持的组织'
     }
   },
-  {
-    icon: 'history_edu',
-    title: {
-      es: 'Testimonios',
-      pt: 'Depoimentos',
-      en: 'Testimonials',
-      fr: 'Témoignages',
-      zh: '感言'
-    },
-    description: {
-      es: 'Historias de éxito de migrantes que se integraron en Uruguay',
-      pt: 'Histórias de sucesso de migrantes que se integraram no Uruguai',
-      en: 'Success stories of migrants who integrated in Uruguay',
-      fr: 'Histoires de réussite de migrants qui se sont intégrés en Uruguay',
-      zh: '成功融入乌拉圭的移民故事'
-    }
-  }
+
 ];
 
 export const languages = [
